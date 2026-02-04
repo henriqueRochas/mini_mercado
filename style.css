@@ -1,0 +1,100 @@
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(231, 217, 182);
+}
+.cabecalho{
+    background-color: rgb(194, 140, 3);
+    padding: 10px;
+    color: bisque;
+}
+
+.sidebar {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    height: 100vh;
+}
+
+.texto-lateral{ 
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: brown;
+    color: rgb(243, 238, 231);
+}
+.texto-lateral h2{
+font-family: 'Courier New', Courier, monospace;
+    margin: 10px;
+    padding: 5px;
+    text-align: center;
+    color: rgb(228, 182, 130);;
+}
+.texto-lateral h3{
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    color: rgb(228, 182, 130);
+}
+.texto-lateral p{
+    font-family: 'Courier New', Courier, monospace;
+}
+.container-img{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    padding: 20px;
+    align-content: center;
+    width: fit-content;
+    margin:  auto;
+    border-radius: 20px;
+    transition: transform 0.2s;
+    
+}
+
+@media (max-width: 1000px){
+    .container-img{
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+}
+.container-img img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    padding: 10px;
+}
+.container-img div:hover{
+    transform: scale(1.1);
+    background-color: brown;
+    border-radius: 10px;
+    padding: 10px;
+    color: bisque;
+}
+
+.container-img h2{
+   font-family:monospace;
+    color: rgb(109, 80, 9);
+    text-align: center;
+    padding: 10px;
+}
+.container-img div:hover h2 {
+    color: bisque;
+}
+footer{
+    background-color: rgb(194, 140, 3);
+    height: 100px;
+    align-content: center;
+    text-align: center;
+}
+footer p{
+    color: bisque;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 32pt;
+}
+
+
